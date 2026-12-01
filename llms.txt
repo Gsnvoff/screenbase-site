@@ -1,0 +1,37 @@
+# Screenbase
+
+> Screenbase is an iPhone app for recording your screen and turning the recording into a polished video. It records through Apple's ReplayKit broadcast extension, then adds auto zoom that follows the action, tap and swipe indicators, captions generated on the device, iPhone mockups, backgrounds, a camera bubble and music. It exports video, GIF or image up to 4K. There is no account, no tracking and no server; recordings stay on the iPhone.
+
+## Facts
+
+- Name: Screenbase (App Store name: "Screenbase: Screen Recorder")
+- Platform: iPhone, iOS 26.0 or later
+- Price: free to download; Screenbase Pro is a monthly ($9.99) or yearly ($59.99) subscription
+- Every Pro feature can be tried for free; Pro is needed to export a project that uses one
+- Free features: 1080p export, voice-over, Remove Background for three photos
+- App Store: https://apps.apple.com/us/app/screenbase-screen-recorder/id6834620632
+- Developer: Kamran Hasanli
+- Privacy: no data collected, per the App Store privacy label
+
+## What it does
+
+- Records the iPhone screen with app sound and optionally the microphone.
+- Imports existing videos and screenshots instead of recording.
+- Auto Zoom that follows the action, or manual zooms.
+- Tap, swipe and step indicators.
+- Captions generated from the voice track, on the device.
+- Automatic pause removal.
+- Blur, pixelate or spotlight parts of the screen.
+- iPhone mockups and 3D motion scenes; gradient, image and pattern backgrounds; shadows, borders, light effects.
+- Text, shapes, emoji, photos and confetti.
+- Camera bubble with background blurred or removed.
+- Cut, split, speed, transitions; music, sound effects, voice-over; separate audio track.
+- Custom thumbnails per video.
+- Export video, GIF or image, up to 4K.
+
+## Pages
+
+- [Support and FAQ](https://gsnvoff.github.io/screenbase-site/): recording, sound, Pro features, subscriptions, storage
+- [How to record your iPhone screen](https://gsnvoff.github.io/screenbase-site/record-iphone-screen.html): the built-in recorder, and how to make the result clear
+- [Privacy policy](https://gsnvoff.github.io/screenbase-site/privacy.html)
+- [Terms of service](https://gsnvoff.github.io/screenbase-site/terms.html)
