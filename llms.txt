@@ -33,5 +33,6 @@
 
 - [Support and FAQ](https://gsnvoff.github.io/screenbase-site/): recording, sound, Pro features, subscriptions, storage
 - [How to record your iPhone screen](https://gsnvoff.github.io/screenbase-site/record-iphone-screen.html): the built-in recorder, and how to make the result clear
+- [Best iPhone screen recorder, compared](https://gsnvoff.github.io/screenbase-site/best-iphone-screen-recorder.html): Screenbase, Zella and Creavit on price, free tiers and on-device editing, plus where the built-in recorder stops
 - [Privacy policy](https://gsnvoff.github.io/screenbase-site/privacy.html)
 - [Terms of service](https://gsnvoff.github.io/screenbase-site/terms.html)
